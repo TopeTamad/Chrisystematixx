@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Base layout helpers for Tailwind */
+html, body, #root {
+  height: 100%;
+}
+/* Use Tailwind utility classes directly in components */
